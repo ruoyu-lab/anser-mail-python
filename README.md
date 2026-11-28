@@ -6,10 +6,10 @@ The SDK for [Anser Mail](https://mail.ruoyulab.dev): send and receive email thro
 ## Install
 
 ```bash
-pip install git+https://github.com/ruoyu-lab/anser-mail-python
+pip install anser-mail
 ```
 
-It is not on PyPI yet, so pip installs it from GitHub; add a tag such as `@v0.2.0` to pin a release.
+It is imported as `anser_mail`.
 
 ## Sending
 
